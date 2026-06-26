@@ -1,0 +1,19 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey"],
+      "responses": ["Hello! How can I help you today?"]
+    },
+    {
+      "tag": "refund",
+      "patterns": ["refund", "money back"],
+      "responses": ["Refunds are processed within 5-7 business days."]
+    },
+    {
+      "tag": "shipping",
+      "patterns": ["shipping", "delivery"],
+      "responses": ["Shipping usually takes 3-5 business days."]
+    }
+  ]
+}
